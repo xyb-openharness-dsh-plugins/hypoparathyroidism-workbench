@@ -26,3 +26,6 @@
 | MinerU 接入 | 未接入：报告导入按"原件存放 + 摘要候选"形态，解析位明确标注未接入 | 夜间无法验证 MinerU 服务可用性；18 号 v2 六部件随 M5 移植 |
 | 品牌占位名 | 小钙宝 CalPal（占位，等品牌定稿替换） | 家族命名惯例，"钙"为病种核心词 |
 | 试验线 | 有：ClinicalTrials.gov 可查到甲旁减相关试验，按 35 号四段链路做，检索词含 hypoparathyroidism + 相关干预 | 非肿瘤但确有试验线；M4 实测后如失败如实裁剪并记录 |
+
+## §六 M2 移植补充记录（2026-11-16）
+- check-placeholder-free 与 psc 系运行时注入架构冲突：public/app.js 的 __VERSION_DISPLAY__、dsh/server.js 的 __API_BASE__ 是 server.js 运行时 .replace 注入的契约令牌（两种形态同一份文件，见 scripts/migrate-public.mjs 头注），不是初始化漏替换。psc/cervical 检查链均无此闸。处置：本仓 check 链暂摘该闸；初始化占位符（{{name}}/<slug>）残留由 check-derivative-leftovers 与 wording 闸兜底。M9 回流：给 check-placeholder-free 增加运行时令牌白名单后再挂回。

@@ -61,7 +61,7 @@ const BOOT_BLOCK = `
       app.state.page = 'dash'
       app.state.sub = {}
       app.state.range = 'all'
-      app.state.picked = { CRP: true, ESR: true, WBC: false, cTnI: false, 'NT-proBNP': false, ALT: false, Cr: false, '体温': false }
+      app.state.picked = { CRP: true, ESR: true, eGFR: false, cTnI: false, 'NT-proBNP': false, VD: false, Cr: false, '体温': false }
       app.state.showEpisodes = true
       app.state.flipped = {}
       app.render()
